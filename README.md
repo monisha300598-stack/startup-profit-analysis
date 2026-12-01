@@ -31,7 +31,4 @@ This project analyzes the relationship between startup spending on Research & De
 -Marketing costs should be held accountable. They are the largest cost and there isn’t much evidence to show they are effective. Test campaigns and measure results before increasing the budget.
 
 ## Conclusion
-The regression model explains about 95% of the variation in profit and predicts profits of about 70,038 and 70,555 for the two new startups. The company should focus its budget on R&D, examine its administration and marketing spend, and collect more data over time to confirm these findings.
-
-## Conclusion
 The project explores startup spending patterns and profit performance to support data-driven business decisions.
